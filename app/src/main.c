@@ -42,7 +42,7 @@ void t_coop_fn(void *p1, void *p2, void *p3)
             k_busy_wait(20000);
         }
         LOG_INF("T_COOP yielding");
-         k_sleep(K_MSEC(100));
+        k_yield();
     }
 }
 

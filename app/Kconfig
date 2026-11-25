@@ -1,1 +1,9 @@
+mainmenu "Scheduler lab"
+
+config LAB_COOPERATIVE_THREAD
+    bool "Enable the cooperative scheduling experiment"
+    default n
+    help
+      Add a cooperative thread that stays ready and yields after busy work.
+
 source "Kconfig.zephyr"

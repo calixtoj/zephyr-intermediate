@@ -1,9 +1,29 @@
-mainmenu "Scheduler lab"
+mainmenu "Laboratorios de Zephyr"
+
+choice LAB_SELECTION
+    prompt "Elegí el laboratorio"
+    default LAB_2
+
+config LAB_1
+    bool "Laboratorio 1: planificación"
+
+config LAB_2
+    bool "Laboratorio 2: sincronización"
+
+endchoice
 
 config LAB_COOPERATIVE_THREAD
-    bool "Enable the cooperative scheduling experiment"
+    bool "Habilitar el thread cooperativo del laboratorio 1"
+    depends on LAB_1
     default n
     help
-      Add a cooperative thread that stays ready and yields after busy work.
+      Agrega un thread cooperativo que cede después de hacer trabajo activo.
+
+config LAB_USE_MUTEX
+    bool "Proteger el contador con un mutex"
+    depends on LAB_2
+    default y
+    help
+      Desactivá esta opción para observar la condición de carrera.
 
 source "Kconfig.zephyr"

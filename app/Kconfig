@@ -10,6 +10,9 @@ config LAB_1
 config LAB_2
     bool "Laboratorio 2: sincronización"
 
+config LAB_3
+    bool "Laboratorio 3: ejecución diferida"
+
 endchoice
 
 config LAB_COOPERATIVE_THREAD
@@ -25,5 +28,21 @@ config LAB_USE_MUTEX
     default y
     help
       Desactivá esta opción para observar la condición de carrera.
+
+choice LAB_3_MODE
+    prompt "Modo del laboratorio 3"
+    depends on LAB_3
+    default LAB_3_WORKQUEUE
+
+config LAB_3_POLLING
+    bool "Polling cada 10 ms"
+
+config LAB_3_WORKQUEUE
+    bool "Workqueue por evento"
+
+config LAB_3_DEBOUNCE
+    bool "Debounce de ráfagas"
+
+endchoice
 
 source "Kconfig.zephyr"

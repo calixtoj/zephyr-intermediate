@@ -5,3 +5,4 @@ project(my_zephyr_app)
 
 target_sources_ifdef(CONFIG_LAB_1 app PRIVATE src/main.c)
 target_sources_ifdef(CONFIG_LAB_2 app PRIVATE src/lab2.c)
+target_sources_ifdef(CONFIG_LAB_3 app PRIVATE src/lab3.c)

@@ -13,6 +13,9 @@ config LAB_2
 config LAB_3
     bool "Laboratorio 3: ejecución diferida"
 
+config LAB_4
+    bool "Laboratorio 4: comunicación con zbus"
+    
 endchoice
 
 config LAB_COOPERATIVE_THREAD
@@ -42,6 +45,7 @@ config LAB_3_WORKQUEUE
 
 config LAB_3_DEBOUNCE
     bool "Debounce de ráfagas"
+
 
 endchoice
 

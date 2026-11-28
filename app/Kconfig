@@ -15,7 +15,10 @@ config LAB_3
 
 config LAB_4
     bool "Laboratorio 4: comunicación con zbus"
-    
+
+config LAB_5
+    bool "Laboratorio 5: memoria y confiabilidad"
+
 endchoice
 
 config LAB_COOPERATIVE_THREAD

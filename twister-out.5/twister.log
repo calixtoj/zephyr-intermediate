@@ -1,0 +1,761 @@
+2026-11-29 19:56:58,631 - twister - INFO - Using Ninja..
+2026-11-29 19:56:58,866 - twister - INFO - Zephyr version: v4.2.0
+2026-11-29 19:56:58,873 - twister - DEBUG - Running cmake script /home/jcalixto/Documents/zephyr-training/deps/zephyr/cmake/verify-toolchain.cmake
+2026-11-29 19:56:58,875 - twister - DEBUG - Calling cmake: /usr/bin/cmake -DFORMAT=json -P /home/jcalixto/Documents/zephyr-training/deps/zephyr/cmake/verify-toolchain.cmake
+2026-11-29 19:56:59,607 - twister - DEBUG - Finished running /home/jcalixto/Documents/zephyr-training/deps/zephyr/cmake/verify-toolchain.cmake
+2026-11-29 19:56:59,607 - twister - INFO - Using 'zephyr' toolchain.
+2026-11-29 19:57:03,375 - twister - DEBUG - Reading testsuite configuration files under /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm...
+2026-11-29 19:57:03,375 - twister - DEBUG - Found possible testsuite in /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm
+2026-11-29 19:57:03,381 - twister - DEBUG - No duplicates found.
+2026-11-29 19:57:03,381 - twister - DEBUG - platform filter: ['native_sim']
+2026-11-29 19:57:03,381 - twister - DEBUG -   vendor filter: []
+2026-11-29 19:57:03,381 - twister - DEBUG -     arch_filter: None
+2026-11-29 19:57:03,382 - twister - DEBUG -      tag_filter: None
+2026-11-29 19:57:03,382 - twister - DEBUG -     exclude_tag: None
+2026-11-29 19:57:03,382 - twister - DEBUG - Checking platform filter: ['native_sim']
+2026-11-29 19:57:03,382 - twister - INFO - Building initial testsuite list...
+2026-11-29 19:57:03,382 - twister - INFO - Writing JSON report /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/testplan.json
+2026-11-29 19:57:03,400 - twister - INFO - JOBS: 8
+2026-11-29 19:57:03,401 - twister - INFO - Adding tasks to the queue...
+2026-11-29 19:57:03,401 - twister - DEBUG - adding native_sim/native/host/homework.unit.temp_alarm
+2026-11-29 19:57:03,402 - twister - DEBUG - adding native_sim/native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:03,402 - twister - INFO - Added initial list of jobs to queue
+2026-11-29 19:57:03,408 - twister - DEBUG - Running cmake on /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-29 19:57:03,409 - twister - DEBUG - Running cmake on /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-29 19:57:03,410 - twister - DEBUG - Calling cmake: /usr/bin/cmake -B/home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm.ordered -DTC_RUNID=2d111c9c1415957159aa9b26e957fdb5 -DTC_NAME=homework.unit.temp_alarm.ordered -DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y -DEXTRA_GEN_EDT_ARGS=--edtlib-Werror -GNinja -DPython3_EXECUTABLE=/home/jcalixto/zephyrproject/.venv/bin/python3 -DZEPHYR_TOOLCHAIN_VARIANT=host -S/home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm -DCONFIG_ZTEST_SHUFFLE=n -DBOARD=native_sim/native
+2026-11-29 19:57:03,410 - twister - DEBUG - Calling cmake: /usr/bin/cmake -B/home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm -DTC_RUNID=7a22029f78adb21e61c984100975202f -DTC_NAME=homework.unit.temp_alarm -DCONFIG_COMPILER_WARNINGS_AS_ERRORS=y -DEXTRA_GEN_EDT_ARGS=--edtlib-Werror -GNinja -DPython3_EXECUTABLE=/home/jcalixto/zephyrproject/.venv/bin/python3 -DZEPHYR_TOOLCHAIN_VARIANT=host -S/home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm -DBOARD=native_sim/native
+2026-11-29 19:57:03,418 - twister - DEBUG - Launched 8 jobs
+2026-11-29 19:57:12,568 - twister - DEBUG - Finished running cmake /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native in 9.16 seconds
+2026-11-29 19:57:12,570 - twister - DEBUG - build test: native_sim/native/host/homework.unit.temp_alarm
+2026-11-29 19:57:12,570 - twister - DEBUG - Building /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-29 19:57:12,571 - twister - DEBUG - Running /usr/bin/cmake --build /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm
+2026-11-29 19:57:12,571 - twister - DEBUG - Finished running cmake /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native in 9.16 seconds
+2026-11-29 19:57:12,573 - twister - DEBUG - build test: native_sim/native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:12,573 - twister - DEBUG - Building /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native
+2026-11-29 19:57:12,574 - twister - DEBUG - Running /usr/bin/cmake --build /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:19,012 - twister - DEBUG - Finished building /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native in 6.44 seconds
+2026-11-29 19:57:19,012 - twister - DEBUG - Determine test cases for test instance: native_sim/native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:19,012 - twister - DEBUG - Determine test cases for test suite: homework.unit.temp_alarm.ordered
+2026-11-29 19:57:19,014 - twister - DEBUG - Finished building /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/tests/temp_alarm for native_sim/native in 6.44 seconds
+2026-11-29 19:57:19,014 - twister - DEBUG - Determine test cases for test instance: native_sim/native/host/homework.unit.temp_alarm
+2026-11-29 19:57:19,015 - twister - DEBUG - Determine test cases for test suite: homework.unit.temp_alarm
+2026-11-29 19:57:19,108 - twister - DEBUG - Test instance native_sim/native/host/homework.unit.temp_alarm.ordered already has 13 testcase(s) known: [<TestCase homework.unit.temp_alarm.ordered.temp_alarm_check.above_threshold with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.channel_get_error_propagates with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_check.below_threshold with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_threshold.new_threshold_clears_alarm with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fetch_error_propagates with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_get_status.status_after_init with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.set_threshold_out_of_range with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_reset.reset_clears_state with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fail_then_recover with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_threshold_out_of_range with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_check.at_threshold with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.get_status_null with None>, <TestCase homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_without_device with None>]
+2026-11-29 19:57:19,108 - twister - DEBUG - Detected 13 Ztest case(s): [homework.unit.temp_alarm.ordered.temp_alarm_reset.reset_clears_state, homework.unit.temp_alarm.ordered.temp_alarm_threshold.new_threshold_clears_alarm, homework.unit.temp_alarm.ordered.temp_alarm_check.above_threshold, homework.unit.temp_alarm.ordered.temp_alarm_check.at_threshold, homework.unit.temp_alarm.ordered.temp_alarm_check.below_threshold, homework.unit.temp_alarm.ordered.temp_alarm_get_status.status_after_init, homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.set_threshold_out_of_range, homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_threshold_out_of_range, homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.init_without_device, homework.unit.temp_alarm.ordered.temp_alarm_invalid_input.get_status_null, homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fail_then_recover, homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.channel_get_error_propagates, homework.unit.temp_alarm.ordered.temp_alarm_sensor_errors.fetch_error_propagates] in /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm.ordered/zephyr/zephyr.elf
+2026-11-29 19:57:19,109 - twister - DEBUG - Test instance native_sim/native/host/homework.unit.temp_alarm already has 13 testcase(s) known: [<TestCase homework.unit.temp_alarm.temp_alarm_check.above_threshold with None>, <TestCase homework.unit.temp_alarm.temp_alarm_sensor_errors.channel_get_error_propagates with None>, <TestCase homework.unit.temp_alarm.temp_alarm_check.below_threshold with None>, <TestCase homework.unit.temp_alarm.temp_alarm_threshold.new_threshold_clears_alarm with None>, <TestCase homework.unit.temp_alarm.temp_alarm_sensor_errors.fetch_error_propagates with None>, <TestCase homework.unit.temp_alarm.temp_alarm_get_status.status_after_init with None>, <TestCase homework.unit.temp_alarm.temp_alarm_invalid_input.set_threshold_out_of_range with None>, <TestCase homework.unit.temp_alarm.temp_alarm_reset.reset_clears_state with None>, <TestCase homework.unit.temp_alarm.temp_alarm_sensor_errors.fail_then_recover with None>, <TestCase homework.unit.temp_alarm.temp_alarm_invalid_input.init_threshold_out_of_range with None>, <TestCase homework.unit.temp_alarm.temp_alarm_check.at_threshold with None>, <TestCase homework.unit.temp_alarm.temp_alarm_invalid_input.get_status_null with None>, <TestCase homework.unit.temp_alarm.temp_alarm_invalid_input.init_without_device with None>]
+2026-11-29 19:57:19,109 - twister - DEBUG - Detected 13 Ztest case(s): [homework.unit.temp_alarm.temp_alarm_reset.reset_clears_state, homework.unit.temp_alarm.temp_alarm_threshold.new_threshold_clears_alarm, homework.unit.temp_alarm.temp_alarm_check.above_threshold, homework.unit.temp_alarm.temp_alarm_check.at_threshold, homework.unit.temp_alarm.temp_alarm_check.below_threshold, homework.unit.temp_alarm.temp_alarm_get_status.status_after_init, homework.unit.temp_alarm.temp_alarm_invalid_input.set_threshold_out_of_range, homework.unit.temp_alarm.temp_alarm_invalid_input.init_threshold_out_of_range, homework.unit.temp_alarm.temp_alarm_invalid_input.init_without_device, homework.unit.temp_alarm.temp_alarm_invalid_input.get_status_null, homework.unit.temp_alarm.temp_alarm_sensor_errors.fail_then_recover, homework.unit.temp_alarm.temp_alarm_sensor_errors.channel_get_error_propagates, homework.unit.temp_alarm.temp_alarm_sensor_errors.fetch_error_propagates] in /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm/zephyr/zephyr.elf
+2026-11-29 19:57:19,111 - twister - DEBUG - run test: native_sim/native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:19,111 - twister - DEBUG - Reset instance status from 'passed' to None before run.
+2026-11-29 19:57:19,112 - twister - DEBUG - Spawning process: /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm.ordered/zephyr/zephyr.exe
+in directory: /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:19,112 - twister - DEBUG - Spawning BinaryHandler Thread for native_sim/native/host/homework.unit.temp_alarm.ordered
+2026-11-29 19:57:19,113 - twister - DEBUG - run test: native_sim/native/host/homework.unit.temp_alarm
+2026-11-29 19:57:19,113 - twister - DEBUG - Reset instance status from 'passed' to None before run.
+2026-11-29 19:57:19,113 - twister - DEBUG - Spawning process: /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm/zephyr/zephyr.exe
+in directory: /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/native_sim_native/host/homework.unit.temp_alarm
+2026-11-29 19:57:19,114 - twister - DEBUG - Spawning BinaryHandler Thread for native_sim/native/host/homework.unit.temp_alarm
+2026-11-29 19:57:19,116 - twister - DEBUG - OUTPUT: *** Booting Zephyr OS build v4.2.0 ***
+2026-11-29 19:57:19,116 - twister - DEBUG - OUTPUT: *** Booting Zephyr OS build v4.2.0 ***
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_check
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_sensor_errors
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,117 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,118 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,119 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_check succeeded
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_get_status
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,120 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,121 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_get_status succeeded
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_invalid_input
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,122 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,123 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_sensor_errors succeeded
+2026-11-29 19:57:19,124 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_sensor_errors
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_invalid_input succeeded
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_reset
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,125 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_reset succeeded
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_sensor_errors
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,126 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,127 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,128 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_sensor_errors succeeded
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_threshold
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,129 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_threshold succeeded
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,130 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT: ------ TESTSUITE SUMMARY START ------
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT: SUITE PASS - 100.00% [temp_alarm_check]: pass = 3, fail = 0, skip = 0, total = 3 duration = 0.000 seconds
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_check.test_above_threshold] duration = 0.000 seconds
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_check.test_at_threshold] duration = 0.000 seconds
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,131 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_check.test_below_threshold] duration = 0.000 seconds
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: SUITE PASS - 100.00% [temp_alarm_get_status]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_sensor_errors succeeded
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_get_status.test_status_after_init] duration = 0.000 seconds
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_sensor_errors
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: SUITE SKIP -   0.00% [temp_alarm_invalid_input]: pass = 0, fail = 0, skip = 4, total = 4 duration = 0.000 seconds
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,132 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_get_status_null] duration = 0.000 seconds
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_init_threshold_out_of_range] duration = 0.000 seconds
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_init_without_device] duration = 0.000 seconds
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_set_threshold_out_of_range] duration = 0.000 seconds
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT: SUITE SKIP -   0.00% [temp_alarm_reset]: pass = 0, fail = 0, skip = 1, total = 1 duration = 0.000 seconds
+2026-11-29 19:57:19,133 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_reset.test_reset_clears_state] duration = 0.000 seconds
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: SUITE SKIP -   0.00% [temp_alarm_sensor_errors]: pass = 0, fail = 0, skip = 3, total = 3 duration = 0.000 seconds
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_sensor_errors.test_channel_get_error_propagates] duration = 0.000 seconds
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_sensor_errors.test_fail_then_recover] duration = 0.000 seconds
+2026-11-29 19:57:19,134 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_sensor_errors.test_fetch_error_propagates] duration = 0.000 seconds
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: SUITE PASS - 100.00% [temp_alarm_threshold]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_threshold.test_new_threshold_clears_alarm] duration = 0.000 seconds
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,135 - twister - DEBUG - OUTPUT: ------ TESTSUITE SUMMARY END ------
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: RunID: 2d111c9c1415957159aa9b26e957fdb5
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: PROJECT EXECUTION SUCCESSFUL
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,136 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,137 - twister - DEBUG - OUTPUT: START - test_fail_then_recover
+2026-11-29 19:57:19,137 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,137 - twister - DEBUG - OUTPUT:  SKIP - test_fail_then_recover in 0.000 seconds
+2026-11-29 19:57:19,137 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,137 - twister - DEBUG - OUTPUT: START - test_fetch_error_propagates
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT:  SKIP - test_fetch_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT: START - test_channel_get_error_propagates
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT:  SKIP - test_channel_get_error_propagates in 0.000 seconds
+2026-11-29 19:57:19,138 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_sensor_errors succeeded
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_reset
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,139 - twister - DEBUG - Expected suite names:['temp_alarm_sensor_errors', 'temp_alarm_invalid_input', 'temp_alarm_get_status', 'temp_alarm_check', 'temp_alarm_threshold', 'temp_alarm_reset']
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,139 - twister - DEBUG - Detected suite names:['temp_alarm_check', 'temp_alarm_get_status', 'temp_alarm_invalid_input', 'temp_alarm_reset', 'temp_alarm_sensor_errors', 'temp_alarm_threshold']
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,139 - twister - DEBUG - run status: native_sim/native/host/homework.unit.temp_alarm.ordered passed
+2026-11-29 19:57:19,139 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,140 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,140 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,140 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,140 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,140 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,141 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,141 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,141 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,141 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_reset succeeded
+2026-11-29 19:57:19,141 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_reset
+2026-11-29 19:57:19,142 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,142 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,142 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,142 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,142 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,143 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,143 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,143 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,143 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,143 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,144 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,144 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,144 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,144 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_reset succeeded
+2026-11-29 19:57:19,144 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_reset
+2026-11-29 19:57:19,145 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,145 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,145 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,145 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,145 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,145 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,146 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,146 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,146 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,146 - twister - DEBUG - OUTPUT: START - test_reset_clears_state
+2026-11-29 19:57:19,146 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT:  SKIP - test_reset_clears_state in 0.000 seconds
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_reset succeeded
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_get_status
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,147 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,148 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,148 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,148 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,148 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,148 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,149 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,149 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,149 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,149 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,149 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,149 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_get_status succeeded
+2026-11-29 19:57:19,150 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_get_status
+2026-11-29 19:57:19,150 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,150 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,150 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,150 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,150 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,151 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,152 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,152 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_get_status succeeded
+2026-11-29 19:57:19,152 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_get_status
+2026-11-29 19:57:19,152 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,152 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,152 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,153 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,153 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,153 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,153 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,153 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,153 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: START - test_status_after_init
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT:  PASS - test_status_after_init in 0.000 seconds
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_get_status succeeded
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_threshold
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,154 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,155 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,156 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,156 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,156 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,156 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,156 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,156 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_threshold succeeded
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_threshold
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,157 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,158 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,159 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_threshold succeeded
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_threshold
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,160 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,161 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,161 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,161 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,161 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,161 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,161 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT: START - test_new_threshold_clears_alarm
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,162 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Threshold updated to 50 C[0m
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT:  PASS - test_new_threshold_clears_alarm in 0.000 seconds
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_threshold succeeded
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_check
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,163 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,164 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,164 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,164 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,164 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,164 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,165 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,166 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,167 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,167 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,167 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,167 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,167 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,167 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,168 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,168 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,168 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,168 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,168 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,168 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,169 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_check succeeded
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_check
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,170 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,171 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,171 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,171 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,171 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,171 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,171 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,172 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,172 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,172 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,172 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,172 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,173 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,173 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,173 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,173 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,173 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,173 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,174 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,174 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,174 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,174 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,174 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,174 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,175 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,176 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,176 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,176 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,176 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,176 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,177 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_check succeeded
+2026-11-29 19:57:19,177 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_check
+2026-11-29 19:57:19,177 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,177 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,177 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,177 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,178 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,178 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,178 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,178 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,178 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,178 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,179 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,180 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,180 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,180 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,180 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,180 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,180 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,181 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,181 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,181 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,181 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,181 - twister - DEBUG - OUTPUT: START - test_at_threshold
+2026-11-29 19:57:19,181 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,182 - twister - DEBUG - OUTPUT:  PASS - test_at_threshold in 0.000 seconds
+2026-11-29 19:57:19,182 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,182 - twister - DEBUG - OUTPUT: START - test_above_threshold
+2026-11-29 19:57:19,182 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,182 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [1;33m<wrn> temp_alarm: Alarm! temp=40 > threshold=30[0m
+2026-11-29 19:57:19,182 - twister - DEBUG - OUTPUT:  PASS - test_above_threshold in 0.000 seconds
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT: START - test_below_threshold
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT:  PASS - test_below_threshold in 0.000 seconds
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_check succeeded
+2026-11-29 19:57:19,183 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_invalid_input
+2026-11-29 19:57:19,184 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,184 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,184 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,184 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,184 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,184 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,185 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,186 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,186 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,186 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,186 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,186 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,186 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,187 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,187 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,187 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,187 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,187 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,187 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,188 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,189 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,189 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,189 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,189 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,189 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,189 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,190 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,191 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,191 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,191 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,191 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,191 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_invalid_input succeeded
+2026-11-29 19:57:19,191 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_invalid_input
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,192 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,193 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,194 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,194 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,194 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,194 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,194 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,194 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,195 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,195 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,195 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,195 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,195 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,195 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,196 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,196 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,196 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,196 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,196 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,196 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,197 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,198 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,199 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,199 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,199 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,199 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_invalid_input succeeded
+2026-11-29 19:57:19,200 - twister - DEBUG - OUTPUT: Running TESTSUITE temp_alarm_invalid_input
+2026-11-29 19:57:19,200 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,200 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,200 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,200 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,201 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,201 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,201 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,201 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,201 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,202 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,202 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,202 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,202 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,202 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,203 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,203 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,203 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,203 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,203 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,204 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,204 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,204 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,204 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,204 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,204 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,205 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,205 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,205 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,205 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,205 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,205 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT: START - test_set_threshold_out_of_range
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT:  SKIP - test_set_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,206 - twister - DEBUG - OUTPUT: START - test_init_without_device
+2026-11-29 19:57:19,207 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,207 - twister - DEBUG - OUTPUT:  SKIP - test_init_without_device in 0.000 seconds
+2026-11-29 19:57:19,207 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,207 - twister - DEBUG - OUTPUT: START - test_init_threshold_out_of_range
+2026-11-29 19:57:19,207 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,207 - twister - DEBUG - OUTPUT:  SKIP - test_init_threshold_out_of_range in 0.000 seconds
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT: START - test_get_status_null
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT: [00:00:00.000,000] [0m<inf> temp_alarm: Temperature alarm initialized (threshold=30 C)[0m
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT:  SKIP - test_get_status_null in 0.000 seconds
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT: TESTSUITE temp_alarm_invalid_input succeeded
+2026-11-29 19:57:19,208 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT: ------ TESTSUITE SUMMARY START ------
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT: SUITE PASS - 100.00% [temp_alarm_check]: pass = 3, fail = 0, skip = 0, total = 3 duration = 0.000 seconds
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_check.test_above_threshold] duration = 0.000 seconds
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_check.test_at_threshold] duration = 0.000 seconds
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_check.test_below_threshold] duration = 0.000 seconds
+2026-11-29 19:57:19,209 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT: SUITE PASS - 100.00% [temp_alarm_get_status]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_get_status.test_status_after_init] duration = 0.000 seconds
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT: SUITE SKIP -   0.00% [temp_alarm_invalid_input]: pass = 0, fail = 0, skip = 4, total = 4 duration = 0.000 seconds
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_get_status_null] duration = 0.000 seconds
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_init_threshold_out_of_range] duration = 0.000 seconds
+2026-11-29 19:57:19,210 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_init_without_device] duration = 0.000 seconds
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_invalid_input.test_set_threshold_out_of_range] duration = 0.000 seconds
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT: SUITE SKIP -   0.00% [temp_alarm_reset]: pass = 0, fail = 0, skip = 1, total = 1 duration = 0.000 seconds
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_reset.test_reset_clears_state] duration = 0.000 seconds
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT: SUITE SKIP -   0.00% [temp_alarm_sensor_errors]: pass = 0, fail = 0, skip = 3, total = 3 duration = 0.000 seconds
+2026-11-29 19:57:19,211 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_sensor_errors.test_channel_get_error_propagates] duration = 0.000 seconds
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_sensor_errors.test_fail_then_recover] duration = 0.000 seconds
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT:  - SKIP - [temp_alarm_sensor_errors.test_fetch_error_propagates] duration = 0.000 seconds
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT: SUITE PASS - 100.00% [temp_alarm_threshold]: pass = 1, fail = 0, skip = 0, total = 1 duration = 0.000 seconds
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT:  - PASS - [temp_alarm_threshold.test_new_threshold_clears_alarm] duration = 0.000 seconds
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT: ------ TESTSUITE SUMMARY END ------
+2026-11-29 19:57:19,212 - twister - DEBUG - OUTPUT: 
+2026-11-29 19:57:19,213 - twister - DEBUG - OUTPUT: ===================================================================
+2026-11-29 19:57:19,213 - twister - DEBUG - OUTPUT: RunID: 7a22029f78adb21e61c984100975202f
+2026-11-29 19:57:19,213 - twister - DEBUG - OUTPUT: PROJECT EXECUTION SUCCESSFUL
+2026-11-29 19:57:19,214 - twister - DEBUG - Expected suite names:['temp_alarm_sensor_errors', 'temp_alarm_invalid_input', 'temp_alarm_get_status', 'temp_alarm_check', 'temp_alarm_threshold', 'temp_alarm_reset']
+2026-11-29 19:57:19,214 - twister - DEBUG - Detected suite names:['temp_alarm_sensor_errors', 'temp_alarm_reset', 'temp_alarm_get_status', 'temp_alarm_threshold', 'temp_alarm_check', 'temp_alarm_invalid_input']
+2026-11-29 19:57:19,214 - twister - DEBUG - run status: native_sim/native/host/homework.unit.temp_alarm passed
+2026-11-29 19:57:19,223 - twister - INFO - 2 test scenarios (2 configurations) selected, 0 configurations filtered (0 by static filter, 0 at runtime).
+2026-11-29 19:57:19,223 - twister - INFO - [32m2 of 2[39m executed test configurations passed (100.00%), 0 built (not run), 0 failed, 0 errored, with no warnings in 20.59 seconds.
+2026-11-29 19:57:19,223 - twister - INFO - 10 of 10 executed test cases passed (100.00%) on 1 out of total 1115 platforms (0.09%).
+2026-11-29 19:57:19,224 - twister - INFO - 16 selected test cases not executed: 16 skipped.
+2026-11-29 19:57:19,224 - twister - INFO - [32m2[39m test configurations executed on platforms, [36m0[39m test configurations were only built.
+2026-11-29 19:57:19,224 - twister - INFO - Saving reports...
+2026-11-29 19:57:19,224 - twister - INFO - Writing JSON report /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/twister.json
+2026-11-29 19:57:19,225 - twister - INFO - Writing xunit report /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/twister.xml...
+2026-11-29 19:57:19,229 - twister - INFO - Writing xunit report /home/jcalixto/Documents/zephyr-training/zephyr-intermediate/twister-out/twister_report.xml...
+2026-11-29 19:57:19,236 - twister - INFO - Run completed

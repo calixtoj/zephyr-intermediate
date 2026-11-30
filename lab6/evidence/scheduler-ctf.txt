@@ -1,0 +1,22 @@
+before: babeltrace2 trace-lab6-before
+[21:00:00.500000000] (+0.000000000) semaphore_give_enter: { id = 134620660 }
+[21:00:00.500000000] (+0.000000000) semaphore_give_exit: { id = 134620660 }
+[21:00:00.500000000] (+0.000000000) isr_exit: 
+[21:00:00.500000000] (+0.000000000) thread_switched_out: { thread_id = 134625248, name = "idle" }
+[21:00:00.500000000] (+0.000000000) thread_switched_in: { thread_id = 134620864, name = "maintenance" }
+[21:00:00.545000000] (+0.000000000) thread_switched_out: { thread_id = 134620864, name = "maintenance" }
+[21:00:00.545000000] (+0.000000000) thread_switched_in: { thread_id = 134621024, name = "control" }
+[21:00:00.545000000] (+0.000000000) thread_switched_out: { thread_id = 134621024, name = "control" }
+[21:00:00.545000000] (+0.000000000) thread_switched_in: { thread_id = 134625248, name = "idle" }
+
+after: babeltrace2 trace-lab6-after
+[21:00:00.500000000] (+0.000000000) semaphore_give_enter: { id = 134620660 }
+[21:00:00.500000000] (+0.000000000) semaphore_give_exit: { id = 134620660 }
+[21:00:00.500000000] (+0.000000000) isr_exit: 
+[21:00:00.500000000] (+0.000000000) thread_switched_out: { thread_id = 134625248, name = "idle" }
+[21:00:00.500000000] (+0.000000000) thread_switched_in: { thread_id = 134621024, name = "control" }
+[21:00:00.500000000] (+0.000000000) thread_switched_out: { thread_id = 134621024, name = "control" }
+[21:00:00.500000000] (+0.000000000) thread_switched_in: { thread_id = 134620864, name = "maintenance" }
+[21:00:00.545000000] (+0.000000000) thread_switched_out: { thread_id = 134620864, name = "maintenance" }
+[21:00:00.545000000] (+0.000000000) thread_switched_in: { thread_id = 134625248, name = "idle" }
+

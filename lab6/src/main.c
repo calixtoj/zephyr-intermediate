@@ -5,11 +5,12 @@
 LOG_MODULE_REGISTER(homework, LOG_LEVEL_INF);
 
 #define STACK_SIZE            2048
-#define CONTROL_PRIORITY         3
+#define CONTROL_PRIORITY CONFIG_LAB6_CONTROL_PRIORITY
 #define MAINTENANCE_PRIORITY     4
 #define EVENT_PERIOD_MS        250
 #define MAINTENANCE_LOAD_US  45000
 #define CONTROL_DEADLINE_MS  10
+#define WARNING_INTERVAL_MS 1000
 
 struct control_event {
     uint32_t seq;
@@ -57,6 +58,8 @@ static void control_fn(void *p1, void *p2, void *p3)
     ARG_UNUSED(p1); ARG_UNUSED(p2); ARG_UNUSED(p3);
 
     uint32_t deadline_misses = 0;
+    uint32_t last_warning_ms = 0;
+    bool warning_logged = false;
 
     while (true) {
         struct control_event event;
@@ -67,22 +70,26 @@ static void control_fn(void *p1, void *p2, void *p3)
             continue;
         }
 
+        /* Deadline: timer expiry to the start of control processing. */
         uint32_t start_ms = k_uptime_get_32();
         uint32_t response_ms = start_ms - event.ready_ms;
 
         if (response_ms > CONTROL_DEADLINE_MS) {
-           deadline_misses++;
+            deadline_misses++;
+            if (!warning_logged || start_ms - last_warning_ms >= WARNING_INTERVAL_MS) {
+                LOG_WRN("[DEADLINE] seq=%u response=%u ms misses=%u",
+                        (unsigned int)event.seq, (unsigned int)response_ms,
+                        (unsigned int)deadline_misses);
+                last_warning_ms = start_ms;
+                warning_logged = true;
+            }
         }
 
         LOG_INF("[CONTROL] seq=%u response=%u ms misses=%u",
-        (unsigned int)event.seq,
-        (unsigned int)response_ms,
-        (unsigned int)deadline_misses);
+                (unsigned int)event.seq,
+                (unsigned int)response_ms,
+                (unsigned int)deadline_misses);
 
-
-        /* TODO: Define a response-time guarantee. */
-        /* TODO: Measure latency and count every deadline miss. */
-        /* TODO: Rate-limit repeated warning messages. */
         /* TODO: Add an application trace event for completion. */
     }
 }

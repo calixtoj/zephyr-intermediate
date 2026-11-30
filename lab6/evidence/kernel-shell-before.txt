@@ -1,0 +1,17 @@
+Captured from the original before-correction run, Zephyr v4.2.0, native_sim.
+The shell was connected to the pseudo-terminal reported by the simulator.
+
+uart:~$ kernel thread list
+Scheduler: 0 since last call
+Threads:
+ 0x80626c0 maintenance
+        options: 0x0, priority: 4 timeout: 0
+        state: pending, entry: 0x80495f1
+        stack size 2048, unused 2024, usage 24 / 2048 (1 %)
+
+ 0x8062760 control
+        options: 0x0, priority: 7 timeout: 0
+        state: pending, entry: 0x8049617
+        stack size 2048, unused 2024, usage 24 / 2048 (1 %)
+
+Other threads omitted. This is a snapshot, not a timeline.

@@ -1,1 +1,7 @@
+config LAB6_CONTROL_PRIORITY
+    int "Control thread priority"
+    default 3
+    help
+      Set to 7 to reproduce the original scheduling delay.
+
 source "Kconfig.zephyr"

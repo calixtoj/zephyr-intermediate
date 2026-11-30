@@ -1,0 +1,19 @@
+uart connected to pseudotty: /dev/pts/18
+*** Booting Zephyr OS build v4.2.0 ***
+[00:00:00.000,000] <inf> homework: === L6 Homework: Runtime Investigation ===
+[00:00:00.000,000] <inf> homework: Control work must start within 10 ms
+[00:00:00.000,000] <inf> homework: Inspect, measure, trace, explain, and correct the delay
+[00:00:00.545,000] <wrn> homework: [DEADLINE] seq=0 response=40 ms misses=1
+[00:00:00.545,000] <inf> homework: [CONTROL] seq=0 response=40 ms misses=1
+[00:00:00.795,000] <inf> homework: [CONTROL] seq=1 response=40 ms misses=2
+[00:00:01.045,000] <inf> homework: [CONTROL] seq=2 response=40 ms misses=3
+[00:00:01.295,000] <inf> homework: [CONTROL] seq=3 response=40 ms misses=4
+[00:00:01.545,000] <wrn> homework: [DEADLINE] seq=4 response=40 ms misses=5
+[00:00:01.545,000] <inf> homework: [CONTROL] seq=4 response=40 ms misses=5
+[00:00:01.795,000] <inf> homework: [CONTROL] seq=5 response=40 ms misses=6
+[00:00:02.045,000] <inf> homework: [CONTROL] seq=6 response=40 ms misses=7
+[00:00:02.295,000] <inf> homework: [CONTROL] seq=7 response=40 ms misses=8
+[00:00:02.545,000] <wrn> homework: [DEADLINE] seq=8 response=40 ms misses=9
+[00:00:02.545,000] <inf> homework: [CONTROL] seq=8 response=40 ms misses=9
+[00:00:02.795,000] <inf> homework: [CONTROL] seq=9 response=40 ms misses=10
+Error on: nce_sem_rewait(&this->sem_hw)
